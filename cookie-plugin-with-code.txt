@@ -1,0 +1,142 @@
+Jquery plugin name: ihavecookies
+
+$('body').ihavecookies({
+        title: "🍪 Cookies &amp; Privacy Policy",
+        message: "This website uses cookies to ensure you get the best experience on our website.",
+        link: "/privacy_policy/",
+        delay: 3000,
+        expires: 30,
+        cookieTypes: [{
+                type: 'Site Preferences',
+                value: 'preferences',
+                description: 'These are cookies that are related to your site preferences, e.g. remembering your username, site colours, etc.'
+            },
+            {
+                type: 'Analytics',
+                value: 'analytics',
+                description: 'Cookies related to site visits, browser types, etc.'
+            },
+            {
+                type: 'Marketing',
+                value: 'marketing',
+                description: 'Cookies related to marketing, e.g. newsletters, social media, etc'
+            }
+        ],
+        onAccept: function() {},
+        moreInfoLabel: 'More information',
+        acceptBtnLabel: 'Accept Cookies',
+        advancedBtnLabel: 'Customise Cookies',
+        uncheckBoxes: false,
+        cookieTypesTitle: 'Select cookies to accept',
+        fixedCookieTypeLabel: 'Necessary',
+        fixedCookieTypeDesc: 'These are cookies that are essential for the website to work correctly.',
+
+    });
+
+css styling
+
+#gdpr-cookie-message {
+    position: fixed;
+    left: 30px;
+    bottom: 30px;
+    max-width: 600px;
+    background-color: #3B3646;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 6px 6px rgb(0 0 0 / 25%);
+    margin-left: 30px;
+    font-family: system-ui;
+}
+#gdpr-cookie-message h4 {
+    color: #EE4B56;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+#gdpr-cookie-message h5 {
+        color: var(--red);
+        font-family: 'Quicksand', sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 10px;
+    }
+    #gdpr-cookie-message p, #gdpr-cookie-message ul {
+        color: white;
+        font-size: 15px;
+        line-height: 1.5em;
+    }
+    #gdpr-cookie-message p:last-child {
+        margin-bottom: 0;
+        text-align: right;
+    }
+    #gdpr-cookie-message li {
+        all: initial;
+        all: unset;
+        width: 49%;
+        display: inline-block;
+    }
+    #gdpr-cookie-message a {
+        color: var(--red);
+        text-decoration: none;
+        font-size: 15px;
+        padding-bottom: 2px;
+        border-bottom: 1px dotted rgba(255,255,255,0.75);
+        transition: all 0.3s ease-in;
+    }
+    #gdpr-cookie-message a:hover {
+        color: white;
+        border-bottom-color: var(--red);
+        transition: all 0.3s ease-in;
+    }
+#gdpr-cookie-message button {
+    border: none;
+    background: var(--red);
+    color: white;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 15px;
+    padding: 7px;
+    border-radius: 3px;
+    margin-left: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease-in;
+}
+#gdpr-cookie-message button:hover {
+        background: white;
+        color: var(--red);
+        transition: all 0.3s ease-in;
+    }
+    button#gdpr-cookie-advanced {
+        background: white;
+        color: var(--red);
+    }
+    #gdpr-cookie-message button:disabled {
+        opacity: 0.3;
+    }
+    #gdpr-cookie-message input[type="checkbox"] {
+        float: none;
+        margin-top: 0;
+        margin-right: 5px;
+    }
+        input[type=text]:focus + label{
+            cursor:inherit !important;
+            transform: scale(0.86) translate(8px, 6px) !important;
+            /*color: red;*/
+        }
+        
+        /*input:not(:placeholder-shown) + label{
+            cursor:inherit !important;
+            transform: scale(0.86) translate(8px, 6px) !important;
+        }*/
+        /*input#address_line_1 label:focus{
+            cursor:inherit;
+            transform: scale(0.86) translate(8px, 6px);   
+        }*/
+        .fa {
+    display: inline-block;
+    font: normal normal normal 14px/1 FontAwesome;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale
+}
